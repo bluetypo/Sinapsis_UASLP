@@ -7,7 +7,7 @@
 ---
 **Sinapsis** is an Open Access typeface created for the **Sinapsis Architecture Workshop** at the Facultad del Hábitat, Universidad Autónoma de San Luis Potosí (UASLP). The typeface is rooted in the personal architectural handwriting of architect **Juan Fernando Cárdenas Guillén**, who founded the workshop in 2011.
 
-The project captures, formalizes, and translates the architectural ductus, rhythm, and structural strokes of the architect's sketchbook lettering into a precision digital typographic system built to professional engineering standards. Sinapsis is developed strictly as a single-style typeface: **Regular** (`Sinapsis-FH Regular`), ensuring complete fidelity to the original ink gestures and pen dynamics without synthetic weight variations.
+The project captures, formalizes, and translates the architectural ductus, rhythm, and structural strokes of the architect's sketchbook lettering into a precision digital typographic system built to professional engineering standards. Sinapsis is developed as a two-weight typeface family — **Regular** (`Sinapsis-FH Regular`) and **Bold** (`Sinapsis-FH Bold`) — preserving the authentic ink gestures and pen dynamics while supporting clear typographic hierarchy.
 
 ---
 
@@ -23,12 +23,12 @@ Sinapsis is conceived from its inception as an **Open Access Resource** dedicate
 ## 3. Design Space & Morphological Characteristics
 The typeface bridges structural architectural intent and functional typographic performance:
 
-* **Single-Style Architectural Fidelity:** Dedicated exclusively to the single **Regular** master, capturing the direct stroke weight, ductus, and cadence of the original drafting pen notes.
+* **Architectural Fidelity in Two Weights:** Available in **Regular** and **Bold**, capturing the direct stroke weight, ductus, and cadence of the original drafting pen notes with added emphasis for display and architectural headings.
 * **Dynamic Architectural Ductus:** Distinctive corner junctions and terminal angles that evoke technical drawing pens, drafting markers, and freehand construction notes.
 * **Contextual Handwriting Engine (`calt`):** A sophisticated OpenType alternation routine that dynamically rotates letter variations (`a`, `n`, `o`, `s`, `y`, `&`), preserving the natural, non-mechanical rhythm of human handwriting.
 * **Stylistic Sets (`ss01`, `ss02`):** Stylistic alternatives providing single-story and terminal flourishing glyph variants.
 * **Metric Discipline:** Systematic optical adjustments across the x-height, ascenders, descenders, and cap height to guarantee legibility across technical drawings, body copy, and environmental signage.
-* **Standardized Vertical Metrics:** Normalized to Google Fonts and Type Network technical specifications (`typoAscender` = 935, `typoDescender` = -355, `winAscent` = 1060, `winDescent` = 355) with `Use Typo Metrics` enabled for cross-platform alignment parity.
+* **Standardized Vertical Metrics:** Normalized to Google Fonts and Type Network technical specifications (`typoAscender` = 935, `typoDescender` = -355, `winAscent` = 1060, `winDescent` = 358) with `Use Typo Metrics` enabled for cross-platform alignment parity.
 
 ---
 

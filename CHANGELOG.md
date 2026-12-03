@@ -6,6 +6,23 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ---
 
+## [1.0.4] - 2026-12-03
+### Added
+- **Bold Style (`Sinapsis-FH Bold` / `SinapsisFH-Bold`):**
+  - Expanded the typeface from a single style to a two-weight family (**Regular** and **Bold**), compiled across all four distribution formats: Desktop (`OTF`, `TTF`) and Web (`WOFF`, `WOFF2`).
+- **Web Showcase Bold Support (`index.html`):**
+  - Added `@font-face` weight `700` loading `SinapsisFH-Bold.woff2` and updated the live specimen and installation guide for both styles.
+
+### Changed
+- **Kerning Adjustments:**
+  - Refined horizontal kerning pairs across `Sinapsis-FH Regular` and `Sinapsis-FH Bold` for improved optical rhythm and spacing consistency.
+- **Vertical Metrics & Metadata (`Version 1.004`):**
+  - Updated `winDescent` to `358` (`winAscent`: `1060`, `typoAscender`: `935`, `typoDescender`: `-355`, `typoLineGap`: `0`).
+- **Repository Documentation & Licensing:**
+  - Updated `README.md`, `docs/`, `EULA.md`, `EULA.txt`, and `CONTRIBUTORS.md` to reflect the two-weight family (`Regular` & `Bold`) and `v1.0.4` release artifacts.
+
+---
+
 ## [1.0.3] - 2026-11-28
 ### Added
 - **Editorial Typographic Specimen (`specimen/Sinapsis_specimen.pdf`):**

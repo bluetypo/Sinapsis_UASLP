@@ -4,13 +4,25 @@
 
 ---
 
-## Architectural Scope: Single Regular Style
+## Architectural Scope: Two-Weight Family (Regular & Bold)
 
-Sinapsis is conceived and finalized exclusively as a **single-style typeface: Regular**. The project prioritizes fidelity to the original notebook manuscripts of Arq. Juan Fernando Cárdenas Guillén, capturing the authentic stroke pressure, ductus, and rhythm of his architectural handwriting without synthetic or extraneous weight variations.
+Sinapsis is developed as a **two-weight typeface family: Regular and Bold**. The project prioritizes fidelity to the original notebook manuscripts of Arq. Juan Fernando Cárdenas Guillén, capturing the authentic stroke pressure, ductus, and rhythm of his architectural handwriting while providing a Bold weight for display titles and visual hierarchy.
 
 ---
 
 ## Release History
+
+### [v1.0.4] - 2026-12-03 (Bold Weight & Kerning Release)
+**Status:** Completed Production Release  
+**Focus:** New **Bold** style (`Sinapsis-FH Bold`), kerning refinements across the family, and full documentation update.
+
+#### Key Engineering Deliverables:
+- **Bold Style (`SinapsisFH-Bold`):** Compiled across Desktop (`OTF`, `TTF`) and Web (`WOFF`, `WOFF2`) formats alongside `SinapsisFH-Regular`.
+- **Kerning Refinements:** Updated horizontal kerning pairs in `Version 1.004` builds for improved spacing rhythm.
+- **Vertical Metrics Update:** Adjusted `winDescent` to `358` across both weights (`winAscent`: `1060`, `typoAscender`: `935`, `typoDescender`: `-355`).
+- **Documentation & Showcase Update:** Updated `README.md`, `docs/`, `EULA.md`, `EULA.txt`, `CONTRIBUTORS.md`, and `index.html` for the two-weight family.
+
+---
 
 ### [v1.0.3] - 2026-11-28 (Specimen & Documentation Release)
 **Status:** Completed Production Release  

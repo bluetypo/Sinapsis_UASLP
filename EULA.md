@@ -1,7 +1,7 @@
 # End User License Agreement (EULA) — Sinapsis
 
-**Typeface:** Sinapsis (Sinapsis-FH Regular)  
-**Style:** Regular (Single Style)  
+**Typeface:** Sinapsis (`Sinapsis-FH Regular`, `Sinapsis-FH Bold`)  
+**Styles:** Regular, Bold  
 **Status:** Open Access Resource  
 **Copyright Holders:** © 2026, Taller de Arquitectura Sinapsis — Facultad del Hábitat, Universidad Autónoma de San Luis Potosí (UASLP) (https://habitat.uaslp.mx) & Manuel Guerrero Salinas — Bluetypo (https://bluetypo.com)  
 **Reserved Font Names:** "Sinapsis", "Sinapsis-FH"  
@@ -10,7 +10,7 @@
 ---
 
 ## 1. Overview & Licensing Framework (Open Access)
-The **Sinapsis** font software is an **Open Access educational, architectural, and design resource** developed to advance visual culture within the Sinapsis Architecture Workshop, the Facultad del Hábitat (UASLP), and the international creative community. Sinapsis is conceived and released exclusively as a single, authentic **Regular** style faithful to the original architectural handwriting of Arq. Juan Fernando Cárdenas Guillén.
+The **Sinapsis** font software is an **Open Access educational, architectural, and design resource** developed to advance visual culture within the Sinapsis Architecture Workshop, the Facultad del Hábitat (UASLP), and the international creative community. Sinapsis is released as a two-weight family (**Regular** and **Bold**) faithful to the original architectural handwriting of Arq. Juan Fernando Cárdenas Guillén.
 
 It is released free of charge under the terms of the **SIL Open Font License (OFL), Version 1.1**. This End User License Agreement (EULA) affirms the open, royalty-free nature of the font software, providing an explicit summary of rights and permitted uses for students, faculty, researchers, professionals, studios, and institutions.
 

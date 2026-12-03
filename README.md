@@ -21,11 +21,11 @@ Sinapsis_UASLP/
 │   └── scans/              # Archival notebook manuscript scans (23 JPG pages)
 ├── builds/                 # Compiled binaries ready for testing and production
 │   ├── otf/
-│   │   └── proof/          # Desktop OpenType-CFF binary (SinapsisFH-Regular.otf)
-│   ├── ttf/                # TrueType binary (SinapsisFH-Regular.ttf)
+│   │   └── proof/          # Desktop OpenType-CFF binaries (SinapsisFH-Regular.otf, SinapsisFH-Bold.otf)
+│   ├── ttf/                # TrueType binaries (SinapsisFH-Regular.ttf, SinapsisFH-Bold.ttf)
 │   ├── woff/
-│   │   └── proof/          # Web Open Font Format binary (SinapsisFH-Regular.woff)
-│   ├── woff2/              # Web Open Font Format 2 binary (SinapsisFH-Regular.woff2)
+│   │   └── proof/          # Web Open Font Format binaries (SinapsisFH-Regular.woff, SinapsisFH-Bold.woff)
+│   ├── woff2/              # Web Open Font Format 2 binaries (SinapsisFH-Regular.woff2, SinapsisFH-Bold.woff2)
 │   ├── release/            # Clean distribution packages (.zip)
 │   └── package_release.sh  # Automated sanitized packaging utility
 ├── docs/                   # Technical documentation and specifications
@@ -61,17 +61,17 @@ Sinapsis_UASLP/
 
 ## Typographic Style & Scope
 
-Sinapsis is purposefully engineered as a single-style typeface: **Regular** (`Sinapsis-FH Regular`). The project focuses with maximum fidelity on preserving and translating the singular gesture, organic ductus, stroke weight, and rhythm of Arq. Juan Fernando Cárdenas Guillén's notebook manuscripts.
+Sinapsis is engineered as a two-weight typeface family: **Regular** (`Sinapsis-FH Regular`) and **Bold** (`Sinapsis-FH Bold`). Both styles preserve the singular gesture, organic ductus, and rhythm of Arq. Juan Fernando Cárdenas Guillén's notebook manuscripts, providing clear typographic hierarchy for headings, architectural annotations, and body copy.
 
-| Parameter | Value |
-| :--- | :--- |
-| **Family Name (ID 1 / 16)** | `Sinapsis-FH` |
-| **Subfamily Name (ID 2 / 17)** | `Regular` |
-| **Full Font Name (ID 4)** | `Sinapsis-FH Regular` |
-| **PostScript Name (ID 6)** | `SinapsisFH-Regular` |
-| **Weight Class (`usWeightClass`)** | `400` (Normal / Regular) |
-| **Width Class (`usWidthClass`)** | `5` (Medium) |
-| **Target Distribution Formats** | Desktop (`.otf`, `.ttf`), Web (`.woff`, `.woff2`) |
+| Parameter | Regular | Bold |
+| :--- | :--- | :--- |
+| **Typographic Family Name (ID 16)** | `Sinapsis-FH` | `Sinapsis-FH` |
+| **Typographic Subfamily Name (ID 17)** | `Regular` | `Bold` |
+| **Full Font Name (ID 4)** | `Sinapsis-FH Regular` | `Sinapsis-FH Bold` |
+| **PostScript Name (ID 6)** | `SinapsisFH-Regular` | `SinapsisFH-Bold` |
+| **Version (ID 5)** | `Version 1.004` | `Version 1.004` |
+| **Width Class (`usWidthClass`)** | `5` (Medium) | `5` (Medium) |
+| **Target Distribution Formats** | Desktop (`.otf`, `.ttf`), Web (`.woff`, `.woff2`) | Desktop (`.otf`, `.ttf`), Web (`.woff`, `.woff2`) |
 
 ---
 
@@ -83,7 +83,7 @@ Sinapsis is purposefully engineered as a single-style typeface: **Regular** (`Si
 * **Units Per Em (UPM):** 1000 UPM.
 * **Vertical Metrics (Google Fonts / Type Network standard):**
   * `typoAscender`: 935 | `typoDescender`: -355 | `typoLineGap`: 0
-  * `winAscent`: 1060 | `winDescent`: 355
+  * `winAscent`: 1060 | `winDescent`: 358
   * `hheaAscender`: 935 | `hheaDescender`: -355 | `hheaLineGap`: 0
   * `Use Typo Metrics` enabled (`fsSelection` bit 7).
 * **OpenType Features (GSUB/GPOS):**

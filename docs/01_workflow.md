@@ -46,7 +46,7 @@ flowchart TD
 ### Step 6: Glyphs 3 Master Ingestion
 * **Master Source File:** `Sinapsis.glyphs` (Glyphs 3 design master, maintained separately from the public distribution repo).
 * **Editor:** Glyphs 3.x.
-* **Master Setup:** Single master **Regular**, setting sidebearings (LSB / RSB), component inheritance, vertical metric alignment zones (Baseline, x-Height, Cap Height, Ascender, Descender), and anchor positioning (`top`, `bottom`, `ogonek`).
+* **Master Setup:** Two-weight family (**Regular** and **Bold**), setting sidebearings (LSB / RSB), component inheritance, vertical metric alignment zones (Baseline, x-Height, Cap Height, Ascender, Descender), and anchor positioning (`top`, `bottom`, `ogonek`).
 * **Vertical Metrics Automation:** Running [`scripts/AjustarMetricasVerticales.py`](../scripts/AjustarMetricasVerticales.py) to configure Typo, Win, and Hhea metrics conforming to Google Fonts / Type Network specifications.
 
 ### Step 7: OpenType Feature Engineering & Script Generation
@@ -64,11 +64,11 @@ flowchart TD
 
 Compiled binaries are generated into their dedicated directories:
 
-* **Desktop CFF OpenType (.otf):** `builds/otf/proof/SinapsisFH-Regular.otf`
-* **Desktop TrueType (.ttf):** `builds/ttf/SinapsisFH-Regular.ttf`
-* **Web Open Font Format (.woff):** `builds/woff/proof/SinapsisFH-Regular.woff`
-* **Web Open Font Format 2 (.woff2):** `builds/woff2/SinapsisFH-Regular.woff2`
-* **Official Distribution Archives:** `builds/release/Sinapsis-FH_v1.0.3.zip`
+* **Desktop CFF OpenType (.otf):** `builds/otf/proof/SinapsisFH-Regular.otf`, `builds/otf/proof/SinapsisFH-Bold.otf`
+* **Desktop TrueType (.ttf):** `builds/ttf/SinapsisFH-Regular.ttf`, `builds/ttf/SinapsisFH-Bold.ttf`
+* **Web Open Font Format (.woff):** `builds/woff/proof/SinapsisFH-Regular.woff`, `builds/woff/proof/SinapsisFH-Bold.woff`
+* **Web Open Font Format 2 (.woff2):** `builds/woff2/SinapsisFH-Regular.woff2`, `builds/woff2/SinapsisFH-Bold.woff2`
+* **Official Distribution Archives:** `builds/release/Sinapsis-FH_v1.0.4.zip`
 
 ### Export Configuration Guidelines:
 1. **Remove Overlaps:** Enable during export to produce clean composite contours.
@@ -87,7 +87,7 @@ Before tagging releases or packaging:
    * Verify all glyphs pass inflection, missing extrema, and overlapping node checks.
 2. **Automated Fontbakery Validation:**
    ```bash
-   fontbakery check-universal builds/otf/proof/SinapsisFH-Regular.otf
+   fontbakery check-universal builds/otf/proof/SinapsisFH-Regular.otf builds/otf/proof/SinapsisFH-Bold.otf
    ```
 3. **Typographic Proofing:**
    * Evaluate editorial typesetting proofs in Adobe InDesign and inspect vertical metrics (`tests/Sinapsis-reporte-metricas-verticales.pdf`).
@@ -107,6 +107,6 @@ To prepare a production-grade Open Access distribution package:
 4. Update `CHANGELOG.md` with semantic release notes.
 5. Create an annotated Git tag:
    ```bash
-   git tag -a v1.0.3 -m "Release v1.0.3"
+   git tag -a v1.0.4 -m "Release v1.0.4"
    git push origin main --tags
    ```

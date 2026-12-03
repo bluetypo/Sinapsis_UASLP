@@ -4,40 +4,41 @@
 
 ---
 
-## 1. Scope & Single-Style Architecture
+## 1. Scope & Two-Weight Family Architecture
 
-Sinapsis is designed and released strictly as a single-weight typeface: **Regular** (`Sinapsis-FH Regular`). It intentionally omits synthetic or interpolated weights (Light, Bold, Black) and Italics in order to focus with absolute typographic integrity on the authentic handwriting and drafting pen ductus of architect Juan Fernando Cárdenas Guillén.
+Sinapsis is designed and released as a two-weight typeface family: **Regular** (`Sinapsis-FH Regular`) and **Bold** (`Sinapsis-FH Bold`). Both styles preserve the authentic handwriting and drafting pen ductus of architect Juan Fernando Cárdenas Guillén while supporting clear typographic hierarchy.
 
-* **Family Name (ID 1):** `Sinapsis-FH`
-* **Subfamily Name (ID 2):** `Regular`
-* **Unique Font Identifier (ID 3):** `1.003;BLTY;SinapsisFH-Regular`
-* **Full Font Name (ID 4):** `Sinapsis-FH Regular`
-* **Version String (ID 5):** `Version 1.003`
-* **PostScript Name (ID 6):** `SinapsisFH-Regular`
-* **Typographic Family Name (ID 16):** `Sinapsis-FH`
-* **Typographic Subfamily Name (ID 17):** `Regular`
+| Name Table Field | Regular | Bold |
+| :--- | :--- | :--- |
+| **Family Name (ID 1)** | `Sinapsis-FH` | `Sinapsis-FH Bold` |
+| **Subfamily Name (ID 2)** | `Regular` | `Regular` |
+| **Unique Font Identifier (ID 3)** | `1.004;BLTY;SinapsisFH-Regular` | `1.004;BLTY;SinapsisFH-Bold` |
+| **Full Font Name (ID 4)** | `Sinapsis-FH Regular` | `Sinapsis-FH Bold` |
+| **Version String (ID 5)** | `Version 1.004` | `Version 1.004` |
+| **PostScript Name (ID 6)** | `SinapsisFH-Regular` | `SinapsisFH-Bold` |
+| **Typographic Family Name (ID 16)** | `Sinapsis-FH` | `Sinapsis-FH` |
+| **Typographic Subfamily Name (ID 17)** | `Regular` | `Bold` |
 
 ---
 
 ## 2. Weight Encoding & OS/2 Table Values
 
-Weight and width classifications in the `OS/2` table conform to OpenType specifications for a standard Regular weight:
+`OS/2` and vertical metric values for the `v1.0.4` builds:
 
 | Parameter | Setting | Description |
 | :--- | :--- | :--- |
-| `usWeightClass` | `400` | Normal / Regular |
 | `usWidthClass` | `5` | Medium (100% normal width) |
 | `sFamilyClass` | `0` | No classification |
-| `panose` | `(0, 0, 4, 0, 0, 0, 0, 0, 0, 0)` | Normal weight, proportioned ductus |
-| `fsSelection` | Bit 6 (`REGULAR`), Bit 7 (`USE_TYPO_METRICS`) | Standard regular selection with typo metrics enabled |
+| `fsSelection` | `0x00C0` (`REGULAR`, `USE_TYPO_METRICS`) | Typo metrics enabled for cross-platform line-height parity |
+| `typoAscender` / `typoDescender` / `typoLineGap` | `935` / `-355` / `0` | Google Fonts / Type Network vertical metrics |
+| `winAscent` / `winDescent` | `1060` / `358` | Windows clipping boundaries |
 
 ---
 
-## 3. Style Linking Specification
+## 3. Style Grouping Specification
 
-Because Sinapsis is a standalone single-style typeface:
-* It does not link to separate Bold or Italic font files.
-* Standard office applications (Microsoft 365, Google Docs) will identify the font as a self-contained Regular style.
+* Applications that support OpenType typographic family grouping (`nameID 16` / `nameID 17`, such as Adobe Illustrator, InDesign, Photoshop, Figma, and browsers) group both weights under **`Sinapsis-FH`** (`Regular` and `Bold`).
+* Legacy applications relying solely on `nameID 1` / `nameID 2` list `Sinapsis-FH` and `Sinapsis-FH Bold` as separate menu entries.
 
 ---
 
@@ -45,10 +46,10 @@ Because Sinapsis is a standalone single-style typeface:
 
 PostScript names do not exceed 29 characters, contain no spaces or special characters, and strictly match the compiled binary filenames:
 
-| Format | Target Directory | Filename | PostScript Name (ID 6) |
+| Format | Target Directory | Filenames | PostScript Names (ID 6) |
 | :--- | :--- | :--- | :--- |
-| **Desktop OpenType-CFF** | `builds/otf/proof/` | `SinapsisFH-Regular.otf` | `SinapsisFH-Regular` |
-| **Desktop TrueType** | `builds/ttf/` | `SinapsisFH-Regular.ttf` | `SinapsisFH-Regular` |
-| **Webfont WOFF** | `builds/woff/proof/` | `SinapsisFH-Regular.woff` | `SinapsisFH-Regular` |
-| **Webfont WOFF2** | `builds/woff2/` | `SinapsisFH-Regular.woff2` | `SinapsisFH-Regular` |
-| **Release Archive** | `builds/release/` | `Sinapsis-FH_v1.0.3.zip` | — |
+| **Desktop OpenType-CFF** | `builds/otf/proof/` | `SinapsisFH-Regular.otf`, `SinapsisFH-Bold.otf` | `SinapsisFH-Regular`, `SinapsisFH-Bold` |
+| **Desktop TrueType** | `builds/ttf/` | `SinapsisFH-Regular.ttf`, `SinapsisFH-Bold.ttf` | `SinapsisFH-Regular`, `SinapsisFH-Bold` |
+| **Webfont WOFF** | `builds/woff/proof/` | `SinapsisFH-Regular.woff`, `SinapsisFH-Bold.woff` | `SinapsisFH-Regular`, `SinapsisFH-Bold` |
+| **Webfont WOFF2** | `builds/woff2/` | `SinapsisFH-Regular.woff2`, `SinapsisFH-Bold.woff2` | `SinapsisFH-Regular`, `SinapsisFH-Bold` |
+| **Release Archive** | `builds/release/` | `Sinapsis-FH_v1.0.4.zip` | — |

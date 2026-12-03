@@ -1,6 +1,6 @@
 # Contributors & Credits — Sinapsis
 
-The following individuals and institutions are the authors, sponsors, and contributors behind the development of the **Sinapsis** typeface (Regular):
+The following individuals and institutions are the authors, sponsors, and contributors behind the development of the **Sinapsis** typeface (**Regular** & **Bold**):
 
 ---
 
