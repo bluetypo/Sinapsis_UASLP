@@ -27,6 +27,7 @@ Sinapsis is designed and released as a two-weight typeface family: **Regular** (
 
 | Parameter | Setting | Description |
 | :--- | :--- | :--- |
+| `usWeightClass` | `400` (Regular) / `700` (Bold) | Normal / Bold weight encoding |
 | `usWidthClass` | `5` | Medium (100% normal width) |
 | `sFamilyClass` | `0` | No classification |
 | `fsSelection` | `0x00C0` (`REGULAR`, `USE_TYPO_METRICS`) | Typo metrics enabled for cross-platform line-height parity |

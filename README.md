@@ -70,6 +70,7 @@ Sinapsis is engineered as a two-weight typeface family: **Regular** (`Sinapsis-F
 | **Full Font Name (ID 4)** | `Sinapsis-FH Regular` | `Sinapsis-FH Bold` |
 | **PostScript Name (ID 6)** | `SinapsisFH-Regular` | `SinapsisFH-Bold` |
 | **Version (ID 5)** | `Version 1.004` | `Version 1.004` |
+| **Weight Class (`usWeightClass`)** | `400` (Regular) | `700` (Bold) |
 | **Width Class (`usWidthClass`)** | `5` (Medium) | `5` (Medium) |
 | **Target Distribution Formats** | Desktop (`.otf`, `.ttf`), Web (`.woff`, `.woff2`) | Desktop (`.otf`, `.ttf`), Web (`.woff`, `.woff2`) |
 
